@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "935257228744",
+    "project_id": "danceashley-1cc31",
+    "storage_bucket": "danceashley-1cc31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935257228744:android:52a7ce60bb3bb06941acfd",
+        "android_client_info": {
+          "package_name": "com.danceashley.danceashley"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjwByMckGSxk0436LLXS3JWQ-PJLFdgjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935257228744:android:768f1e8bdbc91d2541acfd",
+        "android_client_info": {
+          "package_name": "com.example.danceashley"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjwByMckGSxk0436LLXS3JWQ-PJLFdgjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935257228744:android:be9dade6652d84d741acfd",
+        "android_client_info": {
+          "package_name": "com.mycompany.damovilesuiiact7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjwByMckGSxk0436LLXS3JWQ-PJLFdgjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
